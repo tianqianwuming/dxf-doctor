@@ -1,0 +1,15 @@
+- id: dxf-doctor-check
+  name: dxf-doctor geometry check
+  description: Run deterministic DXF/CAD geometry and drafting quality checks on staged DXF files.
+  entry: dxf-doctor check
+  language: python
+  files: '\.dxf$'
+  require_serial: false
+
+- id: dxf-doctor-sheets
+  name: dxf-doctor multi-sheet check
+  description: Run automatic multi-sheet CAD diagnostics on staged DXF files.
+  entry: dxf-doctor sheets
+  language: python
+  files: '\.dxf$'
+  require_serial: false
